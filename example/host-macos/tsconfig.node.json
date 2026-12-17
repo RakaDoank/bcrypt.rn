@@ -1,0 +1,12 @@
+{
+	"extends": "../../tsconfig.base.node.json",
+	"compilerOptions": {
+		"composite": true
+	},
+	"include": [
+		"./bundo.config.mts",
+		"./babel.config.js",
+		"./metro.config.js",
+		"./react-native.config.js"
+	]
+}

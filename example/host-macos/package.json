@@ -1,0 +1,23 @@
+{
+	"name": "@example/host-macos",
+	"private": true,
+	"version": "0.0.1",
+	"dependencies": {
+		"@example/app": "workspace:*",
+		"bundo-appgen": "0.0.14",
+		"bundo-window": "0.0.3",
+		"bundo.rn": "0.0.8",
+		"react": "19.2.9",
+		"react-native": "0.83.10",
+		"react-native-macos": "0.83.2",
+		"react-native-safe-area-context": "5.10.1",
+		"react-native-svg": "15.16.2"
+	},
+	"devDependencies": {
+		"@react-native/babel-preset": "0.83.10",
+		"@react-native/metro-config": "0.83.10",
+		"@rnx-kit/metro-config": "2.2.6",
+		"@rnx-kit/metro-resolver-symlinks": "0.3.2",
+		"react-native-svg-transformer": "1.5.3"
+	}
+}

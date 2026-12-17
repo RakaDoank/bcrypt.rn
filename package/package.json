@@ -1,0 +1,78 @@
+{
+	"name": "bcrypt.rn",
+	"description": "Bcrypt hashing library for React Native",
+	"version": "1.0.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/RakaDoank/react-native-bcrypt-blowfish.git",
+		"directory": "package"
+	},
+	"keywords": [
+		"bcrypt",
+		"bcrypt.rn",
+		"blowfish",
+		"crypto",
+		"encryption",
+		"auth",
+		"authentication",
+		"password",
+		"react-native"
+	],
+	"peerDependencies": {
+		"react-native": ">=0.79",
+		"react-native-macos": ">=0.81"
+	},
+	"files": [
+		"android",
+		"apple",
+		"cpp",
+		"lib",
+		"src",
+		"*.podspec",
+		"react-native.config.js",
+		"!android/build",
+		"!android/gradle",
+		"!android/gradlew",
+		"!android/gradlew.bat",
+		"!android/local.properties",
+		"!apple/build"
+	],
+	"publishConfig": {
+		"exports": {
+			".": {
+				"import": {
+					"types": {
+						"types": "./lib/typescript/module/index.d.ts",
+						"default": "./src/index.ts"
+					},
+					"import": "./lib/module/index.js",
+					"default": "./src/index.ts"
+				},
+				"require": {
+					"types": {
+						"types": "./lib/typescript/commonjs/index.d.ts",
+						"default": "./src/index.ts"
+					},
+					"require": "./lib/commonjs/index.js",
+					"default": "./src/index.ts"
+				}
+			},
+			"./package.json": "./package.json"
+		}
+	},
+	"exports": {
+		".": "./src/index.ts",
+		"./package.json": "./package.json"
+	},
+	"codegenConfig": {
+		"name": "BcryptRNSpecs",
+		"type": "modules",
+		"jsSrcsDir": "./src/_specs",
+		"outputDir": {
+			"ios": "./apple"
+		},
+		"android": {
+			"javaPackageName": "rn.bcrypt"
+		}
+	}
+}

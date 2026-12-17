@@ -1,0 +1,20 @@
+{
+	"name": "@example/app",
+	"private": true,
+	"description": "Shared example app module",
+	"version": "0.0.1",
+	"peerDependencies": {
+		"@audira/carbon-react-native": "catalog:",
+		"@audira/carbon-react-native-elements": "catalog:",
+		"@carbon/icons": "catalog:",
+		"bcrypt.rn": "workspace:*",
+		"react": ">=19",
+		"react-native": ">=79",
+		"react-native-safe-area-context": "^5",
+		"react-native-svg": "catalog:"
+	},
+	"exports": {
+		".": "./src/index.ts",
+		"./metadata": "./metadata.mts"
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"files": [],
+	"references": [
+		{ "path": "./example/app" },
+		{ "path": "./example/host-android-ios" },
+		{ "path": "./example/host-macos" },
+		{ "path": "./package" },
+		{ "path": "./tsconfig.node.json" }
+	]
+}
