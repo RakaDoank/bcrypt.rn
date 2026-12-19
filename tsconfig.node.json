@@ -4,6 +4,7 @@
 		"composite": true
 	},
 	"include": [
+		"./lint-staged.config.mjs",
 		"./scripts/**/*"
 	]
 }

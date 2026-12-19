@@ -30,6 +30,7 @@ export default EslintConfig.defineConfig([
 		ignores: [
 			"**/dist/",
 			"**/node_modules/",
+			"**/lib/",
 			"./modules/dictionaries/src/_/",
 			"./modules/room/database/",
 			"./apps/*/expo-env.d.ts",
@@ -102,6 +103,11 @@ export default EslintConfig.defineConfig([
 					],
 					"pathGroups": [
 						{
+							"pattern": "bun",
+							"group": "builtin",
+							"position": "before",
+						},
+						{
 							"pattern": "react",
 							"group": "builtin",
 							"position": "after",
@@ -114,11 +120,6 @@ export default EslintConfig.defineConfig([
 						{
 							"pattern": "expo*",
 							"group": "builtin",
-							"position": "after",
-						},
-						{
-							"pattern": "@/**",
-							"group": "internal",
 							"position": "after",
 						},
 					],
