@@ -1,1 +1,13 @@
-{}
+{
+	"1_0_0": [
+		{
+			"hash": "bffd0b41766d681d88be15ab4ea431dd733919f4",
+			"date": "2026-12-20T01:39:54+07:00",
+			"message": "feat(bcrypt.rn): finalize bcrypt implementation ^_^",
+			"refs": "",
+			"body": "",
+			"author_name": "RakaDoank",
+			"author_email": "rakaaudira@gmail.com"
+		}
+	]
+}
