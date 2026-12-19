@@ -205,7 +205,7 @@ Make sure you do the [Android & iOS App Setup](#android--ios) first. Then, conti
 1. Open **Android Studio**
 2. Open `bcrypt.rn/example/host-android-ios/android` directory
 3. Sync project with gradle files
-   > If you have encountered a problem issue such as `cannot run program 'node'` or similar, you can run the example android app first, see [run the example app](#run-the-example-app), and retry the Gradle sync in Android Studio. Also, you can try to re open the Android Studio from macOS terminal `open -a "Android Studio"`
+   > If you have encountered a problem issue such as `cannot run program 'node'` or similar, you can run the example android app first, see [run the example app](#run-the-example-app), and retry the Gradle sync in Android Studio. Also, you can try to re-open the Android Studio from macOS terminal `open -a "Android Studio"`
 4. In the sidebar explorer of Android Studio with `Android` mode directory, you should can see our `package` directory inside of `app` directory. The `cpp` directory is where the library C++ code lives you can actually do any fixes
 5. Happy Coding :)
 
@@ -291,7 +291,7 @@ Please, follow the [Google Objective-C Style Guide](https://google.github.io/sty
 - `example`: This is the React Native app as the playground of the library development
   - `host-android-ios`: A host example app for Android and iOS with Expo
   - `host-macos`: A host app for macOS app with bundo.rn
-  - `app`: A shared module for bcrypt.rn server and client example that can be used for multiple example host apps
+  - `app`: A shared module for bcrypt.rn app example that can be used for multiple host apps
 - `package`: This is the actual `bcrypt.rn` library source code lives. This directory will be used as the actual `bcrypt.rn` library in the NPM registry and GitHub Packages
 
 ---
