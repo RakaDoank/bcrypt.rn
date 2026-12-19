@@ -47,7 +47,11 @@ async function main(
 
 	const newDraftJson = { ...draftJson } as Record<string, Record<string, string>[]>
 	const parsedSemver = safeSemverAsJsonProperty(semver)
-	newDraftJson[parsedSemver] = [log.latest as never]
+	if(!newDraftJson[parsedSemver]) {
+		newDraftJson[parsedSemver] = [log.latest as never]
+	} else {
+		newDraftJson[parsedSemver].unshift(log.latest as never)
+	}
 
 	node_fs.writeFileSync(
 		node_path.join(import.meta.dirname, "..", "..", "package", ".changelogs", "next-draft.json"),
