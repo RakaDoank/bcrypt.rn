@@ -18,6 +18,7 @@ file(
 	RELATIVE
 	${CMAKE_CURRENT_SOURCE_DIR}
 	"../*.cpp"
+	"../*.cc"
 )
 
 # Codegen source files

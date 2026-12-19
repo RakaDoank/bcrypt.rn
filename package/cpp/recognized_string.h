@@ -29,8 +29,11 @@ public:
   RecognizedString(facebook::jsi::Runtime &rt,
                    const facebook::jsi::Value &value);
 
+  /// Extract a string from an object that has "value" property in it.
+  /// This is a desperate move that React Native maps an unknown type
+  /// to JSI Object in their codegen script.
   RecognizedString(facebook::jsi::Runtime &rt,
-                   const facebook::jsi::Object &object);
+                   const facebook::jsi::Object &customObject);
 
   // Check if the Value is recognized as string
   [[nodiscard]] bool isValid() const;
@@ -38,6 +41,10 @@ public:
   std::string_view getStringView();
 
   std::string getString();
+
+  char *getData();
+
+  [[nodiscard]] size_t getLength() const;
 
   static bool isValid(facebook::jsi::Runtime &rt,
                       const facebook::jsi::Value &value);

@@ -22,18 +22,22 @@ RecognizedString::RecognizedString(facebook::jsi::Runtime &rt,
 }
 
 RecognizedString::RecognizedString(facebook::jsi::Runtime &rt,
-                                   const facebook::jsi::Object &object) {
-  if(object.isArrayBuffer(rt)) {
-    auto arrayBuffer = object.getArrayBuffer(rt);
+                                   const facebook::jsi::Object &customObject) {
+  if(customObject.isArrayBuffer(rt)) {
+    auto arrayBuffer = customObject.getArrayBuffer(rt);
     this->data = reinterpret_cast<char *>(arrayBuffer.data(rt));
     this->length = arrayBuffer.size(rt);
     this->valid = true;
   } else {
-    auto proto = object.getPrototype(rt);
-    if(proto.isString()) {
-      proto.asString(rt).getStringData(rt, this->stringDataHandler);
+    auto value = customObject.getProperty(rt, "value");
+    if(value.isString()) {
+      value.asString(rt).getStringData(rt, this->stringDataHandler);
     }
   }
+
+#ifdef REACT_NATIVE_DEBUG
+  this->check(rt);
+#endif
 }
 
 #ifdef REACT_NATIVE_DEBUG
@@ -54,6 +58,14 @@ std::string_view RecognizedString::getStringView() {
 
 std::string RecognizedString::getString() {
   return {this->data, this->length};
+}
+
+char *RecognizedString::getData() {
+  return this->data;
+}
+
+size_t RecognizedString::getLength() const {
+  return this->length;
 }
 
 bool RecognizedString::isValid(facebook::jsi::Runtime &rt, const facebook::jsi::Value &value) {

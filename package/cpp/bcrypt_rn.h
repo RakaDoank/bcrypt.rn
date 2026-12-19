@@ -4,18 +4,18 @@
 
 namespace facebook::react {
 
-class BcryptRN : public NativeBcryptRNCxxSpec<BcryptRN> {
+class bcrypt_rn : public NativeBcryptRNCxxSpec<bcrypt_rn> {
 
 public:
-  BcryptRN(std::shared_ptr<CallInvoker> jsInvoker);
+  bcrypt_rn(std::shared_ptr<CallInvoker> jsInvoker);
 
   facebook::jsi::Value compare(facebook::jsi::Runtime &rt,
                                facebook::jsi::Object password,
                                facebook::jsi::String encrypted);
 
   bool compareSync(facebook::jsi::Runtime &rt,
-                                   facebook::jsi::Object password,
-                                   facebook::jsi::String encrypted);
+                   facebook::jsi::Object password,
+                   facebook::jsi::String encrypted);
 
   facebook::jsi::Value genSalt(facebook::jsi::Runtime &rt,
                                double rounds,
@@ -25,6 +25,9 @@ public:
                                    double rounds,
                                    facebook::jsi::String minor);
 
+  double getRounds(facebook::jsi::Runtime &rt,
+                   facebook::jsi::String encrypted);
+
   facebook::jsi::Value hash(facebook::jsi::Runtime &rt,
                             facebook::jsi::Object password,
                             facebook::jsi::Object saltOrRounds);
@@ -32,9 +35,6 @@ public:
   facebook::jsi::String hashSync(facebook::jsi::Runtime &rt,
                                 facebook::jsi::Object password,
                                 facebook::jsi::Object saltOrRounds);
-
-  double getRounds(facebook::jsi::Runtime &rt,
-                   facebook::jsi::String encrypted);
 
 };
 

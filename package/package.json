@@ -1,10 +1,14 @@
 {
 	"name": "bcrypt.rn",
-	"description": "Bcrypt hashing library for React Native",
-	"version": "1.0.0",
+	"description": "bcrypt hashing library for React Native",
+	"version": "1000.0.0",
+	"sideEffects": false,
+	"license": "MIT",
+	"author": "RakaDoank <rakaaudira@gmail.com> (https://github.com/RakaDoank)",
+	"homepage": "https://github.com/RakaDoank/bcrypt.rn",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/RakaDoank/react-native-bcrypt-blowfish.git",
+		"url": "https://github.com/RakaDoank/bcrypt.rn.git",
 		"directory": "package"
 	},
 	"keywords": [
@@ -19,8 +23,7 @@
 		"react-native"
 	],
 	"peerDependencies": {
-		"react-native": ">=0.79",
-		"react-native-macos": ">=0.81"
+		"react-native": ">=0.79"
 	},
 	"files": [
 		"android",
@@ -35,14 +38,16 @@
 		"!android/gradlew",
 		"!android/gradlew.bat",
 		"!android/local.properties",
-		"!apple/build"
+		"!apple/build",
+		"!lib/*.tsbuildinfo",
+		"!lib/tsconfig.*.tsbuildinfo"
 	],
 	"publishConfig": {
 		"exports": {
 			".": {
 				"import": {
 					"types": {
-						"types": "./lib/typescript/module/index.d.ts",
+						"types": "./lib/typescript/index.d.ts",
 						"default": "./src/index.ts"
 					},
 					"import": "./lib/module/index.js",
@@ -50,7 +55,7 @@
 				},
 				"require": {
 					"types": {
-						"types": "./lib/typescript/commonjs/index.d.ts",
+						"types": "./lib/typescript/index.d.ts",
 						"default": "./src/index.ts"
 					},
 					"require": "./lib/commonjs/index.js",
