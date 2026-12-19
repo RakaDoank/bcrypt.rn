@@ -23,23 +23,23 @@ async function main(
 ) {
 	const git = simpleGit({ strict: true })
 
-	// const log = await git.log([
-	// 	"main",
-	// 	"--max-count=1",
-	// 	"--",
-	// 	"package/android",
-	// 	"package/apple",
-	// 	"package/cpp",
-	// 	"package/src",
-	// 	"package/bcrypt.rn.podspec",
-	// 	"package/react-native.config.js",
-	// 	"package/package.json",
-	// 	"scripts/bob-the-builder.mts", // also for the bob script
-	// ])
+	const log = await git.log([
+		"main",
+		"--max-count=1",
+		"--",
+		"package/android",
+		"package/apple",
+		"package/cpp",
+		"package/src",
+		"package/bcrypt.rn.podspec",
+		"package/react-native.config.js",
+		"package/package.json",
+		"scripts/bob-the-builder.mts", // also for the bob script
+	])
 
-	const log = await git.log({
-		maxCount: 1,
-	})
+	// const log = await git.log({
+	// 	maxCount: 1,
+	// })
 
 	if(!log.latest) {
 		throw new Error("Something unexpected to get latest GIT log")

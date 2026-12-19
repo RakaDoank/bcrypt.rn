@@ -52,6 +52,8 @@ async function main(
 		markdown += `\n- ${log.hash!.slice(0, 7)} @${log.author_name} — ${log.message}`
 	})
 
+	markdown += "\n" // add empty line at the end
+
 	node_fs.writeFileSync(
 		node_path.join(packagePath, ".changelogs", `v${semver}.md`),
 		markdown,
