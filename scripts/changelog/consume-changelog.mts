@@ -39,8 +39,6 @@ async function main(
 		),
 	) as Record<string, Record<string, string>[]>
 
-	const originalNextDraftJson = { ...nextDraftJson }
-
 	const parsedSemver = safeSemverAsJsonProperty(semver)
 
 	if(!nextDraftJson[parsedSemver]) {
@@ -60,9 +58,11 @@ async function main(
 		"utf8",
 	)
 
+	delete nextDraftJson[parsedSemver]
+
 	node_fs.writeFileSync(
 		nextDraftJsonPath,
-		JSON.stringify(originalNextDraftJson, null, "\t"),
+		JSON.stringify(nextDraftJson, null, "\t"),
 		"utf8",
 	)
 
