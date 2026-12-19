@@ -6,6 +6,7 @@ import {
 import {
 	CarbonReactNative,
 	CarbonStyleSheet,
+	ToastProvider,
 } from "@audira/carbon-react-native"
 
 import {
@@ -21,9 +22,11 @@ export function App() {
 	return (
 		<SafeAreaProvider>
 			<CarbonReactNative>
-				<BgView>
-					<Content/>
-				</BgView>
+				<ToastProvider>
+					<BgView>
+						<Content/>
+					</BgView>
+				</ToastProvider>
 			</CarbonReactNative>
 		</SafeAreaProvider>
 	)

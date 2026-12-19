@@ -7,9 +7,19 @@ import type {
 	TextInputProps,
 } from "@audira/carbon-react-native"
 
+import type {
+	FormItemInputRef,
+} from "./form-item-input-ref"
+
 export interface FormItemInputProps extends Omit<ViewProps, "children"> {
-	textInput: TextInputProps,
-	button?: Omit<Button.PrimaryProps, "onPress"> & {
+	textInput: Omit<TextInputProps, "helperText"> & {
+		defaultHelperText?: string,
+	},
+	buttonPrimary?: Omit<Button.PrimaryProps, "onPress" | "InlineLoading"> & {
 		onPress?: () => Promise<void>,
 	},
+	buttonSecondary?: Omit<Button.SecondaryProps, "onPress" | "InlineLoading"> & {
+		onPress?: () => Promise<void>,
+	},
+	ref?: React.Ref<FormItemInputRef>,
 }
