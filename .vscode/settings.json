@@ -2,5 +2,6 @@
 	"editor.insertSpaces": false,
 	"js/ts.experimental.useTsgo": true,
 	"js/ts.server.showFailedResponses": "auto",
-	"js/ts.tsdk.path": "node_modules/@typescript/native"
+	"js/ts.tsdk.path": "node_modules/@typescript/native",
+	"cmake.autoDetectSourceDirectory": false
 }
