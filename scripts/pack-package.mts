@@ -36,7 +36,7 @@ export function packPackage(
 		delete newPackageJson.publishConfig
 		node_fs.writeFileSync(
 			packageJsonPath,
-			JSON.stringify(newPackageJson, null, "\t"),
+			JSON.stringify(newPackageJson),
 			"utf8",
 		)
 	}
