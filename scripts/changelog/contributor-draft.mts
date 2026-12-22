@@ -34,7 +34,8 @@ async function main(
 		"package/bcrypt.rn.podspec",
 		"package/react-native.config.js",
 		"package/package.json",
-		"scripts/bob-the-builder.mts", // also for the bob script
+		"scripts/bob-the-builder.mts",
+		"scripts/pack-package.mts",
 	])
 
 	// const log = await git.log({
