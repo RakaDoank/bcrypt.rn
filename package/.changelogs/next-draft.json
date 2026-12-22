@@ -1,1 +1,13 @@
-{}
+{
+	"1_0_1": [
+		{
+			"hash": "840e8baae710031bac7474e5e8a03d838b3c83a2",
+			"date": "2026-12-22T21:09:54+07:00",
+			"message": "chore(bcrypt.rn): write the package.json with the default indent spacer",
+			"refs": "",
+			"body": "",
+			"author_name": "RakaDoank",
+			"author_email": "rakaaudira@gmail.com"
+		}
+	]
+}
