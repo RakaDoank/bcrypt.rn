@@ -60,7 +60,7 @@ async function main(
 			newDraftJson,
 			null,
 			"\t",
-		),
+		) + "\n",
 		"utf8",
 	)
 
